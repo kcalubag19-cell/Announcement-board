@@ -1,0 +1,25 @@
+body {
+    text-align: center;
+    font-family: Arial;
+    background-color: #eeeeee;
+}
+
+.container {
+    margin-top: 100px;
+}
+
+input {
+    padding: 8px;
+    width: 200px;
+}
+
+button {
+    padding: 8px 15px;
+    background-color: blue;
+    color: white;
+    border: none;
+}
+
+button:hover {
+    background-color: darkblue;
+}
